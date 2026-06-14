@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-blue-primary: #1D4ED8;
+  --color-blue-dark: #0F2A6B;
+  --color-blue-light: #3B82F6;
+  --color-orange: #F97316;
+  --color-orange-dark: #EA6E0B;
+  --color-bg: #FFFFFF;
+  --color-bg-soft: #F8F9FB;
+  --color-ink: #0A0A0A;
+  --color-ink-muted: #6B7280;
+  --color-ink-subtle: #9CA3AF;
+  --color-border: #E5E7EB;
+
+  /* Typography */
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+
+  /* Spacing / sizing extras */
+  --radius-card: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto; /* Lenis handles this */
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Smooth scrollbar for Lenis */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Selection */
+::selection {
+  background: #1D4ED8;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

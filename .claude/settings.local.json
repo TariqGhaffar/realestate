@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell(Get-Process -Name \"node\" | Where-Object { $_.Id -eq 62140 } | Stop-Process -Force 2>$null; Start-Sleep -Seconds 1; $result = netstat -ano | Select-String \":3000 \"; Write-Host \"Port 3000 status: $result\")",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force)"
+    ]
+  }
+}
